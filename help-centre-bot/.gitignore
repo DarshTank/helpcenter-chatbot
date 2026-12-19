@@ -8,3 +8,6 @@ next-env.d.ts
 output/*.log
 *-debug.log
 .vercel/
+
+.vercel
+.env*

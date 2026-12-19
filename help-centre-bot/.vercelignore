@@ -1,0 +1,12 @@
+# Never upload secrets or local state; env vars are set in Vercel instead.
+.env
+.env.*
+!.env.example
+*firebase-adminsdk*.json
+node_modules
+.next
+.cache
+.data
+output/*.log
+*-debug.log
+.vercel
