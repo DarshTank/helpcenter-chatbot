@@ -44,9 +44,19 @@ export function adminAuth(): Auth {
   return getAuth(adminApp());
 }
 
+// Kept on globalThis: hot reload or a second server bundle re-runs this module, but
+// firebase-admin keeps one Firestore per app, and settings() may only be applied once.
+const g = globalThis as typeof globalThis & { __hearthFirestore?: Firestore };
+
 export function firestore(): Firestore {
   if (db) return db;
+  if (g.__hearthFirestore) return (db = g.__hearthFirestore);
   db = getFirestore(adminApp());
-  db.settings({ ignoreUndefinedProperties: true });
+  try {
+    db.settings({ ignoreUndefinedProperties: true });
+  } catch {
+    // Already initialized by an earlier copy of this module (same settings): reuse it.
+  }
+  g.__hearthFirestore = db;
   return db;
 }
