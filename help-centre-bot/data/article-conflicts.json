@@ -1,0 +1,23 @@
+{
+  "_note": "Articles that are out of date. Found by comparing articles on the same topic (see `npm run audit-articles`) and reviewed by a person. Superseded articles are never shown to the model and may never be cited.",
+  "superseded": [
+    {
+      "id": "A02",
+      "supersededBy": "A01",
+      "topic": "Plan speeds and prices",
+      "reason": "A02 (2024-02-15) lists 50/200/500 Mbps at Rs 499/799/1,199 and two free months for 12-month prepay. A01 (2026-06-02) lists 100 Mbps/300 Mbps/1 Gbps at Rs 599/899/1,499 and one free month."
+    },
+    {
+      "id": "A09",
+      "supersededBy": "A08",
+      "topic": "Installation fee",
+      "reason": "A09 (2025-01-08) says the fee is Rs 1,000 for everyone. A08 (2026-05-14) says Rs 500, waived for 6 or 12 month prepay."
+    },
+    {
+      "id": "A29",
+      "supersededBy": "A28",
+      "topic": "Vacation mode / pausing service",
+      "reason": "A29 (2024-04-22) says free pause up to 30 days via support. A28 (2026-07-01) says up to 60 days a year at Rs 99/month, in the app, not during a prepaid period."
+    }
+  ]
+}

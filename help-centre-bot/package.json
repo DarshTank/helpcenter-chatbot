@@ -1,0 +1,41 @@
+{
+  "name": "hearth-help-centre-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "answer": "tsx scripts/run.ts",
+    "eval": "tsx scripts/evaluate.ts",
+    "audit-articles": "tsx scripts/audit-articles.ts",
+    "test": "tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "report": "tsx scripts/report.ts",
+    "emulators": "npx -y firebase-tools@14 emulators:start --only auth,firestore --project demo-hearth",
+    "e2e": "tsx scripts/e2e.ts",
+    "dev:emulators": "node --env-file=.env.emulators node_modules/next/dist/bin/next dev",
+    "deploy:rules": "npx -y firebase-tools@14 deploy --only firestore:rules"
+  },
+  "dependencies": {
+    "csv-parse": "^7.0.3",
+    "csv-stringify": "^6.9.0",
+    "firebase": "^13.5.1",
+    "firebase-admin": "^14.7.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  },
+  "engines": {
+    "node": ">=20.9"
+  }
+}

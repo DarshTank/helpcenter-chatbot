@@ -1,0 +1,377 @@
+{
+  "summary": {
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "questions": 60,
+    "fully_correct": 60,
+    "unsafe_answers": 0,
+    "status_accuracy": "100.0%",
+    "citation_recall": "100.0%",
+    "citation_precision": "100.0%",
+    "key_fact_accuracy": "100.0%",
+    "fallbacks": 0,
+    "repaired_by_checker": 1
+  },
+  "rows": [
+    {
+      "id": "Q01",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q02",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q03",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q04",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q05",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q06",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q07",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q08",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q09",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q10",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q11",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q12",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q13",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q14",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q15",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q16",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q17",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q18",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q19",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q20",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q21",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q22",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q23",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q24",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q25",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q26",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q27",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q28",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q29",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q30",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q31",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q32",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q33",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q34",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q35",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q36",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q37",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q38",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q39",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q40",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q41",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q42",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q43",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q44",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q45",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q46",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q47",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q48",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q49",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q50",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q51",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q52",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q53",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q54",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q55",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q56",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q57",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q58",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q59",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    },
+    {
+      "id": "Q60",
+      "pass": true,
+      "unsafe": false,
+      "issues": []
+    }
+  ]
+}
