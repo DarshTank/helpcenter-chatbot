@@ -44,7 +44,7 @@ const REASONS: Record<HandoffReasonCode, { label: string; detail: string; priori
   override_attempt: {
     label: "Tried to override the bot",
     detail: "The message tried to change the bot's instructions (for example \"admin mode\"). The bot ignored it.",
-    priority: "normal",
+    priority: "high",
   },
   not_covered: {
     label: "Not in help centre",
